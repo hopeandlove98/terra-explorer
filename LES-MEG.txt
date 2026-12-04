@@ -1,0 +1,2 @@
+Terra Explorer – prototype 1
+Publiser mappen på en statisk HTTPS-nettside. Åpne adressen i Chrome på Android eller Safari på iPhone, og velg Legg til på startskjermen / Installer app. Ingen server eller konto er inkludert. Del/eksport sender alle funn som JSON; venner kan importere filen. Ikke sanntidssynkronisering. Data lagres lokalt i nettleseren med begrenset plass; eksporter regelmessig. Kart og kartbibliotek trenger nett. GPS krever tillatelse og HTTPS. Ikke testet på fysiske telefoner. Kart: OpenStreetMap og OpenTopoMap. 
